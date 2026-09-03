@@ -8,8 +8,8 @@ Atualmente estou construindo minha base em programação e tecnologia por meio d
 
 Tenho interesse em:
 
-- Desenvolvimento de Software
-- Programação em C/SQL
+- Desenvolvimento Web
+- Programação em C
 - Análise de dados
 - Resolução de Problemas
 
