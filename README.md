@@ -9,25 +9,22 @@ Atualmente estou construindo minha base em programação e tecnologia por meio d
 Tenho interesse em:
 
 - Desenvolvimento Web
-- Programação em C
 - Análise de dados
 - Resolução de Problemas
 
 ## Atualmente estudando:
 
-- Linguagem C
+- Linguagem C, Golang e Python
 - Lógica de Programação
 - Git e GitHub
 - HTML e CSS
 - Visual Studio Code
-- Matemática para Computação
 
 ## Objetivos
 
 - Aprimorar minhas habilidades em programação
 - Construir um portfólio acadêmico
 - Participar de projetos de extensão e pesquisa
-- Conquistar oportunidades de estágio
 
 ## Contato
 
